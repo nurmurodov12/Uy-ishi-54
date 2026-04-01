@@ -1,0 +1,55 @@
+.container {
+    width: 1500px;
+    height: auto;
+    margin: auto;
+}
+
+.advantages {
+    /* width: 100%; */
+    padding: 20px 80px;
+    padding-bottom: 60px;
+    background: #1A1A1A;
+}
+.advantages-title h1{
+    font-weight: 700;
+    font-size: 52px;
+    text-transform: uppercase;
+    color: white;
+}
+.advantages-cards {
+    width: 100%;
+    padding-top: 60px;
+    /* padding-left: 50px; */
+    display: flex;
+    gap: 10px;
+}
+.advantages-card {
+    width: 500px;
+    height: auto;
+}
+
+.logo-div{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #FF0000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.logo-div i {
+    font-size: 45px;
+    color: white;
+}
+.advantages-card h3 {
+    color: white;
+    font-weight: 600;
+    padding-top: 20px;
+    font-size: 28px;
+}
+.advantages-card p {
+    font-weight: 400;
+    padding-top: 10px;
+    color: white;
+}

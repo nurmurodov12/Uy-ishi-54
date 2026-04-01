@@ -1,0 +1,16 @@
+.container {
+    width: 1500px;
+    height: auto;
+    margin: auto;
+}
+
+.location {
+    padding: 80px 70px;
+    background: url('../image/location.png');
+    background-size: cover;
+    color: white;
+    height: 550px;
+}
+.location img {
+    width: 100%;
+}

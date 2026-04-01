@@ -1,0 +1,83 @@
+.container {
+    width: 1500px;
+    height: auto;
+    margin: auto;
+}
+
+.footer {
+    padding: 30px 50px;
+    background: linear-gradient(#1A1A1A);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 30%;
+}
+
+.footer-info {
+    width: 30%;
+}
+.footer-info ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.footer-info ul li a{
+    font-weight: 600;
+    font-size: 18px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.footer-licience {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: end;
+}
+
+.logo img {
+    width: 170px;
+}
+.footer-logo-p {
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    padding-top: 25px;
+}
+
+.footer-logo-p2 {
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    padding-top: 15px;
+}
+
+.licencie-div{
+    width: 32px;
+    height: 32px;
+    background-color: #FF0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.licencie-div img {
+    width: 16px;
+}
+.liceince-logo {
+    align-items: center;
+    display: flex;
+    padding-top: 40px;
+    gap: 10px;
+    color: white;
+    font-weight: 600;
+}
+.footer-p{
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+}

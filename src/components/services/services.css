@@ -1,0 +1,40 @@
+.container {
+    width: 1500px;
+    height: auto;
+
+    margin: auto;
+}
+.services {
+    padding: 20px 50px;
+    padding-bottom: 60px;
+    background: #1A1A1A;
+}
+.services-title-h1 {
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.services-title-p {
+    font-weight: 500;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-top: 10px;
+}
+.services-cards{
+    width: 100%;
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 30px;
+}
+.services-card img {
+    width: 324px;
+    height: 230px;
+    border-radius: 10px;
+}
+.services-card p {
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 10px;
+    color: white;
+}

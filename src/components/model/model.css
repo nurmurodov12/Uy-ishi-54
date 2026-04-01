@@ -1,0 +1,68 @@
+.container {
+    width: 1500px;
+    height: auto;
+
+    margin: auto;
+}
+
+.model {
+    padding: 50px 70px;
+    background: #1A1A1A;
+}
+.model-title h1{
+    font-weight: 800;
+    font-size: 52px;
+    text-transform: uppercase;
+    color: white;
+}
+.model-cards {
+    width: 100%;
+    padding-top: 60px;
+    display: flex;
+    gap: 20px;
+}
+.model-card {
+    display: flex;
+    width: 350px;
+    height: auto;
+    padding: 15px 1px;
+    border-radius: 20px;
+    border: 1px solid #FF0000;
+}
+.model-card img{
+    width: 127px;
+}   
+.name-price-first{
+    color: #FF0000;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 10px;
+}   
+.name-price-last {
+    font-weight: 500;
+    font-size: 18px;
+
+    color: white;
+}
+
+.indicators-div {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 30px;
+}
+.indicator-div {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 50px;
+}
+.indicators-div i {
+    color: red;
+
+}

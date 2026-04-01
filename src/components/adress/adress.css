@@ -1,0 +1,129 @@
+.container {
+    width: 1500px;
+    height: auto;
+    margin: auto;
+}
+
+.adress {
+    padding: 50px 70px;
+    background: #1A1A1A;
+}
+
+.adress-info-title h1 {
+    font-size: 52px;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.adress {
+    display: flex;
+    gap: 20px;
+}
+
+.adress-street {
+    padding-top: 10px;
+}
+
+.adress-info {
+    width: 50%;
+}
+
+.nash-adress {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.nash-adress i {
+    color: red;
+    font-size: 30px;
+}
+
+.adress-info-title-p {
+    color: white;
+    font-weight: 600;
+    font-size: 21px;
+}
+
+.adress-info-title-p2 {
+    font-weight: 500px;
+    font-size: 21px;
+    color: white;
+    padding-top: 10px;
+}
+
+.our-about h2 {
+    font-weight: 800;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.adress-register {
+    width: 50%;
+}
+
+.adress-register-div {
+    background-color: #1A1A1A;
+    border: 2px solid #FF0000;
+    border-radius: 20px;
+    padding: 30px 40px;
+    text-align: center;
+    box-shadow:
+        0 0 50px rgba(255, 0, 0, 0.6),
+        0 0 100px rgba(255, 0, 0, 0.4),
+        0 0 200px rgba(255, 0, 0, 0.2);
+}
+
+.adress-register-div h2 {
+    font-weight: 800;
+    color: white;
+    font-size: 42px;
+}
+
+.register-div-p {
+    color: white;
+    padding: 20px 0px;
+    letter-spacing: 2px;
+}
+
+.adress-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.adress-form input::placeholder {
+    color: #1A1A1A80;
+}
+
+.adress-form input,
+select {
+    width: 480px;
+    height: 58px;
+    padding: 10px;
+    outline: none;
+    border-radius: 12px;
+}
+
+.adress-form button {
+    width: 480px;
+    height: 62px;
+    border-radius: 12px;
+    border: 0;
+    background: linear-gradient(#FF0000, #C70000);
+    color: white;
+}
+
+.register-last-p {
+    font-weight: 500;
+    font-size: 21px;
+    width: 510px;
+    padding-top: 20px;
+    text-align: center;
+    padding-left: 90px;
+    color: white;
+}
